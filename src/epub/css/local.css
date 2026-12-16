@@ -29,6 +29,7 @@ section[epub|type~="dedication"] > *{
 	}
 }
 /* End centered dedications */
+
 /* Preface */
 section[epub|type~="preface"]{
 	margin-top: 20vh;
